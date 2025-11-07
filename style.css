@@ -1,0 +1,110 @@
+a{
+    text-decoration: none;
+}
+
+ul, li{
+    list-style: none;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#pass_toggle.dark_body{
+    background-color: rgb(69, 136, 142);
+    color: skyblue;
+}
+
+#pass_toggle {
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: #8767a9;
+}
+#pass_toggle input{
+    border: none;
+    outline: none;
+    padding: 15px 30px;
+    border-top-left-radius: 25px;
+
+}
+
+#pass_toggle input::placeholder{
+    color:#4e7493;
+} 
+
+#pass_toggle .btns{
+    background: #bdc3c7;
+    width: 46px;
+    height: 46px;
+    overflow: hidden;
+    transition: 1s;
+    border-bottom-right-radius: 20px;
+}
+
+#pass_toggle .btns button{
+    height: 100%;
+    width: 100%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background-color:#0a82d1;
+    color: #2d2b2b;
+}
+
+#pass_toggle .btns button:last-child{
+    background-color:#a18fb6 ;
+}
+
+#pass_toggle .btns .btn_up.active{
+    transform: translateY(-100%);
+}
+
+#pass_toggle .btns .btn_down.active{
+    transform: translateY(-100%);
+}
+
+
+.dark_toggle{
+    position: fixed;
+    bottom: 50px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #0f0c0c;
+    overflow: hidden;
+}
+
+.dark_toggle button{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: 0.4s ease-in-out;
+}
+
+.dark_toggle button :last-child{
+    background-color: #f63a3a;
+    color: #22231f;
+}
+
+.dark_toggle .sun.text{
+    transform: translateY(-100%);
+}
+
+.dark_toggle .moon.text{
+    transform: translateY(-100%);
+}
